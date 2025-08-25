@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="shortcut icon" href="https://imgs.search.brave.com/oS_U6kPdZ39vLijIkoXgMV5F6HI2DZP5dhjVuwoSnlE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzYWZhcmku/Y29tL2ltYWdlL2Fu/aW1lLTRrLWlwaG9u/ZS13YWxscGFwZXJz/LmpwZw" />
+    <meta property="og:title" content="./Knowlay"/>
+    <meta property="og:description" content="Hacked By ./Knowlay"/>   
+    <title>HACKED BY Knowlay</title>
+    <link href='https://fonts.googleapis.com/css?family=Megrim' rel='stylesheet' type='text/css'/>
+    <link href='https://fonts.googleapis.com/css?family=Quicksand' rel='stylesheet' type='text/css'/>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: url("https://nathanprinsley-files.prinsh.com/data-1/images/NathanPrinsley-star.gif") no-repeat center center fixed;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: top;
+            background-color: #000000;
+            background-size: 100% 100vh;
+            position: relative;
+            overflow-x: hidden;
+            cursor: none;
+        }
+
+        /* Custom Cursor */
+        .cursor {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #0080FF;
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s;
+            box-shadow: 0 0 20px #0080FF;
+        }
+
+        .cursor-glow {
+            width: 8px;
+            height: 8px;
+            background: #0080FF;
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9998;
+            box-shadow: 0 0 15px #0080FF;
+        }
+
+        /* Floating particles */
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: #0080FF;
+            border-radius: 50%;
+            pointer-events: none;
+            animation: float 8s infinite linear;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) translateX(0px);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-10vh) translateX(100px);
+                opacity: 0;
+            }
+        }
+
+        /* Logo styling with enhanced effects */
+        .logo {
+            width: 350px;
+            height: 240px;
+            margin: 0 auto;
+            margin-top: 30px;
+            -webkit-filter: drop-shadow(0px 0px 15px #0080FF) drop-shadow(0px 0px 30px #0080FF);
+            filter: drop-shadow(0px 0px 15px #0080FF) drop-shadow(0px 0px 30px #0080FF);
+            transition: all 0.3s ease;
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            animation: logoGlow 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes logoGlow {
+            0% { filter: drop-shadow(0px 0px 15px #0080FF) drop-shadow(0px 0px 30px #0080FF); }
+            100% { filter: drop-shadow(0px 0px 25px #0080FF) drop-shadow(0px 0px 50px #ff0080); }
+        }
+
+        .logo:hover {
+            width: 350px;
+            height: 240px;
+            -webkit-filter: drop-shadow(0px 0px 25px #0080FF) drop-shadow(0px 0px 50px #ff0080);
+            transform: scale(1.05) rotateY(3deg);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Enhanced text styling */
+        .defacedby {
+            font-family: 'Orbitron', Megrim, monospace;
+            text-align: center;
+            color: #0080FF;
+            font-weight: bold;
+            font-size: 40px;
+            text-shadow: #0080FF 2px 4px 8px, #ff0080 0px 0px 20px;
+            animation: textGlow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes textGlow {
+            0% { text-shadow: #0080FF 2px 4px 8px, #ff0080 0px 0px 20px; }
+            100% { text-shadow: #0080FF 4px 8px 16px, #ff0080 0px 0px 40px; }
+        }
+
+        .glow {
+            font-family: Quicksand, sans-serif;
+            text-align: center;
+            color: #cccccc;
+            font-style: bold;
+            font-size: 15px;
+            margin-top: 10px;
+            text-shadow: black 2px 4px 8px, #0080FF 0px 0px 10px;
+            animation: fadeInUp 1s ease-out 0.5s both;
+        }
+
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .glow h2 {
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .glow h2 b {
+            display: inline-block;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .greetings {
+            font-family: Quicksand, sans-serif;
+            text-align: center;
+            color: #ffffff;
+            font-size: 15px;
+            margin-top: 25px;
+            text-shadow: black 2px 4px 8px, #0080FF 0px 0px 15px;
+            animation: fadeInUp 1s ease-out 1s both;
+            line-height: 1.6;
+        }
+
+        .greetings b {
+            display: inline-block;
+        }
+
+        /* Enhanced color effects */
+        font[color="red"] {
+            color: #ff3366 !important;
+            text-shadow: #ff3366 0px 0px 10px, #ff3366 2px 2px 15px !important;
+            animation: redGlow 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes redGlow {
+            0% { text-shadow: #ff3366 0px 0px 10px, #ff3366 2px 2px 15px; }
+            100% { text-shadow: #ff3366 0px 0px 20px, #ff3366 4px 4px 25px; }
+        }
+
+        font[color="pink"] {
+            color: #ff66cc !important;
+            text-shadow: #ff66cc 0px 0px 10px !important;
+        }
+
+        font[color="cyan"] {
+            color: #00ffff !important;
+            text-shadow: #00ffff 0px 0px 15px, #00ffff 2px 2px 20px !important;
+            animation: cyanGlow 2.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes cyanGlow {
+            0% { text-shadow: #00ffff 0px 0px 15px, #00ffff 2px 2px 20px; }
+            100% { text-shadow: #00ffff 0px 0px 25px, #00ffff 4px 4px 30px; }
+        }
+
+        font[color="white"] {
+            color: #ffffff !important;
+            text-shadow: #ffffff 0px 0px 10px, #0080FF 2px 2px 15px !important;
+        }
+
+        /* Audio player styling */
+        center {
+            margin: 20px 0;
+            animation: fadeIn 1.5s ease-out 1.5s both;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        audio {
+            margin-top: 20px;
+            background: rgba(0, 128, 255, 0.1);
+            border-radius: 15px;
+            padding: 10px;
+            border: 2px solid rgba(0, 128, 255, 0.3);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        audio:hover {
+            background: rgba(0, 128, 255, 0.2);
+            border-color: rgba(0, 128, 255, 0.6);
+            box-shadow: 0 0 20px rgba(0, 128, 255, 0.5);
+        }
+
+        /* Hover effects for text */
+        .glow:hover, .greetings:hover {
+            transform: translateY(-2px);
+            transition: transform 0.3s ease;
+        }
+
+        /* Mobile responsiveness */
+        @media (max-width: 768px) {
+            .logo {
+                width: 280px;
+                height: 193px;
+                margin-top: 20px;
+            }
+            
+            .defacedby {
+                font-size: 28px;
+            }
+            
+            .glow, .greetings {
+                font-size: 12px;
+                padding: 0 15px;
+            }
+            
+            .glow {
+                margin-top: 8px;
+            }
+            
+            .greetings {
+                margin-top: 15px;
+                line-height: 1.4;
+            }
+            
+            center {
+                margin: 15px 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                width: 250px;
+                height: 172px;
+                margin-top: 15px;
+            }
+            
+            .defacedby {
+                font-size: 24px;
+            }
+            
+            .glow, .greetings {
+                font-size: 11px;
+                padding: 0 10px;
+            }
+        }
+
+        /* Background overlay for better text readability */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-glow"></div>
+
+    <center>
+        <div class="logo">
+            <img src="https://nathanprinsley-files.prinsh.com/data-1/images/NathanPrinsley-giphy.gif" alt="Knowlay Animated Logo" />
+        </div><br/>
+    </center>
+    
+    <div class="glow">
+        <h2>
+            <b>
+                <font color="red" size="7px">"MR. <font color="pink"> Knowlay" </font> </font>
+            </b>
+        </h2>
+        <font color="cyan" size="6px">"!OOPS ! Admin , the site is down"</font>
+    </div>
+    
+    <div class="greetings">
+        <b>
+            <font color="white" size="6px">"I haven't leaked any data, but i could....."</font>
+            <br/><br/>
+            <footer>
+                <font color="white" size="6px">Own by Knowlay</font>
+            </footer>     
+        </b>    
+    </div><br/>
+    
+    <center>
+        <font color="red" size="5">MUSIC</font><br/>
+        <audio autoplay="1" loop="1" controls="1" src="https://nathanprinsley-files.prinsh.com/data-1/mp3/everything-i-need_skylar-grey.mp3" type="audio/mpeg"></audio>
+    </center>
+
+    <script>
+        // Custom Cursor
+        const cursor = document.querySelector('.cursor');
+        const cursorGlow = document.querySelector('.cursor-glow');
+        
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX - 10 + 'px';
+            cursor.style.top = e.clientY - 10 + 'px';
+            cursorGlow.style.left = e.clientX - 4 + 'px';
+            cursorGlow.style.top = e.clientY - 4 + 'px';
+        });
+
+        // Create floating particles
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + 'vw';
+            particle.style.animationDuration = (Math.random() * 4 + 6) + 's';
+            particle.style.animationDelay = Math.random() * 2 + 's';
+            document.body.appendChild(particle);
+            
+            setTimeout(() => {
+                particle.remove();
+            }, 10000);
+        }
+
+        // Generate particles periodically
+        setInterval(createParticle, 300);
+
+        // Add hover effects to logo
+        const logo = document.querySelector('.logo');
+        logo.addEventListener('mouseenter', () => {
+            logo.style.filter = 'drop-shadow(0px 0px 30px #0080FF) drop-shadow(0px 0px 60px #ff0080) drop-shadow(0px 0px 100px #8000ff)';
+        });
+
+        logo.addEventListener('mouseleave', () => {
+            logo.style.filter = '';
+        });
+
+        // Interactive text effects
+        document.querySelectorAll('font[color="red"], font[color="cyan"], font[color="white"]').forEach(element => {
+            element.addEventListener('mouseenter', () => {
+                element.style.transform = 'scale(1.05)';
+                element.style.transition = 'all 0.3s ease';
+            });
+            
+            element.addEventListener('mouseleave', () => {
+                element.style.transform = 'scale(1)';
+            });
+        });
+
+        // Add sparkle effect on mouse move
+        document.addEventListener('mousemove', (e) => {
+            if (Math.random() < 0.1) {
+                const sparkle = document.createElement('div');
+                sparkle.style.position = 'absolute';
+                sparkle.style.left = e.clientX + 'px';
+                sparkle.style.top = e.clientY + 'px';
+                sparkle.style.width = '4px';
+                sparkle.style.height = '4px';
+                sparkle.style.background = '#0080FF';
+                sparkle.style.borderRadius = '50%';
+                sparkle.style.pointerEvents = 'none';
+                sparkle.style.animation = 'sparkle 1s ease-out forwards';
+                sparkle.style.zIndex = '1000';
+                document.body.appendChild(sparkle);
+                
+                setTimeout(() => {
+                    sparkle.remove();
+                }, 1000);
+            }
+        });
+
+        // Add sparkle animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes sparkle {
+                0% {
+                    opacity: 1;
+                    transform: scale(0);
+                }
+                50% {
+                    opacity: 1;
+                    transform: scale(1);
+                }
+                100% {
+                    opacity: 0;
+                    transform: scale(0);
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
